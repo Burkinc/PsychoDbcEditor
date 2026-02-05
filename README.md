@@ -2,6 +2,8 @@
 
 
 Copyright & Notice
+
+
 This project is a public and internal development fork of StorMCore for World of Warcraft: Mists of Pandaria (5.4.8, Build 18414).
 
 This source code is private part of Project-Psycho (StorMCore Pandaria 5.4.8 fork).
